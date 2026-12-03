@@ -257,4 +257,5 @@ Na przykład, jeśli bramka ma adres IP 2.168.1.30, to można użyć komendy **p
 
 Podane przykłady pokazują, że jednak warto zacząć od instrukcji niż automatycznie bezwiedzowo wpisywać zapytania. 
 
+i
 
